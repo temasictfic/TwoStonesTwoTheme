@@ -1,0 +1,210 @@
+{
+	"$schema": "vscode://schemas/color-theme",
+	"type": "dark",
+	"name": "Two Stones Two Color Theme",
+	"semanticHighlighting": true,
+	"semanticTokenColors": {
+		    "struct": "#ffebbf",
+            "enum": "#ffebbf",
+            "*.attribute": "#eddcdcb3",
+            "*.documentation": "#cbcc9396",
+            "boolean": "#fdff6f",
+            "*.constant": "#0088ff",
+            "*.unsafe": "#ff0000",
+            "*.controlFlow":"#ffbfff",
+            "angle": "#00e1ff",
+            "attribute": "#bfffe6",
+            "interface": "#bfffe6",
+            "selfKeyword": "#d0ff00",
+            "builtinType": {
+               "bold": true,
+               "foreground": "#f8f408"
+            },
+            "typeAlias": "#00f2ee",
+	},
+	"colors": {
+		"activityBar.background": "#07021f",
+		"activityBarBadge.background": "#f58e08",
+		"badge.background": "#f58e08",
+		"editor.background": "#171a27",
+		"editor.foreground": "#e5e5e5",
+		"editor.lineHighlightBackground": "#49483e",
+		"editor.selectionBackground": "#49483e",
+		"editorCursor.foreground": "#7d809f",
+		"editorInlayHint.background": "#171a27",
+		"editorInlayHint.foreground": "#7d809f",
+		"editorWhitespace.foreground": "#49483e",
+		"sideBar.background": "#07021fad",
+		"sideBar.foreground": "#7d809f",
+		"statusBar.background": "#07021f",
+		"tab.inactiveBackground": "#07021fad",
+		"titleBar.activeBackground": "#07021f",
+	},
+	"tokenColors": [
+		{
+			"scope": "comment",
+			"settings": {
+				"foreground": "#B87F62"
+			}
+		},
+		{
+			"scope": "string",
+			"settings": {
+				"foreground": "#FBCE33"
+			}
+		},
+		{
+			"scope": "constant.numeric",
+			"settings": {
+				"foreground": "#00ACF6"
+			}
+		},
+		{
+			"scope": "constant.language",
+			"settings": {
+				"foreground": "#27C3CA"
+			}
+		},
+		{
+			"scope": "constant.character, constant.other",
+			"settings": {
+				"foreground": "#41BC8E"
+			}
+		},
+		{
+			"scope": "variable",
+			"settings": {
+				"foreground": "#74D992",
+				"fontStyle": ""
+			}
+		},
+		{
+			"scope": "keyword",
+			"settings": {
+				"foreground": "#FF8E30"
+			}
+		},
+		{
+			"scope": "storage",
+			"settings": {
+				"foreground": "#ECE41D",
+				"fontStyle": ""
+			}
+		},
+		{
+			"scope": "storage.type",
+			"settings": {
+				"foreground": "#F2F2F2",
+				"fontStyle": " italic"
+			}
+		},
+		{
+			"scope": "entity.name.class",
+			"settings": {
+				"foreground": "#AFE61D"
+			}
+		},
+		{
+			"scope": "entity.other.inherited-class",
+			"settings": {
+				"foreground": "#AFE61D",
+				"fontStyle": "italic "
+			}
+		},
+		{
+			"scope": "entity.name.function",
+			"settings": {
+				"foreground": "#27C3CA",
+				"fontStyle": ""
+			}
+		},
+		{
+			"scope": "variable.parameter",
+			"settings": {
+				"foreground": "#FD861F",
+				"fontStyle": "italic"
+			}
+		},
+		{
+			"scope": "entity.name.tag",
+			"settings": {
+				"foreground": "#00ACF6",
+				"fontStyle": ""
+			}
+		},
+		{
+			"scope": "entity.other.attribute-name",
+			"settings": {
+				"foreground": "#FF8E30",
+				"fontStyle": ""
+			}
+		},
+		{
+			"scope": "support.function",
+			"settings": {
+				"foreground": "#27C3CA",
+				"fontStyle": ""
+			}
+		},
+		{
+			"scope": "support.constant",
+			"settings": {
+				"foreground": "#FEFBF6",
+				"fontStyle": ""
+			}
+		},
+		{
+			"scope": "support.type, support.class",
+			"settings": {
+				"foreground": "#EABF4D",
+				"fontStyle": "italic"
+			}
+		},
+		{
+			"scope": "support.other.variable",
+			"settings": {
+				"fontStyle": ""
+			}
+		},
+		{
+			"scope": "invalid",
+			"settings": {
+				"foreground": "#D71E24",
+				"background": "#F8F8F0",
+				"fontStyle": ""
+			}
+		},
+		{
+			"scope": "invalid.deprecated",
+			"settings": {
+				"foreground": "#AE81FF",
+				"background": "#F8F8F0"
+			}
+		},
+		{
+			"scope": "token.info-token",
+			"settings": {
+				"foreground": "#6796E6"
+			}
+		},
+		{
+			"scope": "token.warn-token",
+			"settings": {
+				"foreground": "#CD9731"
+			}
+		},
+		{
+			"scope": "token.error-token",
+			"settings": {
+				"foreground": "#F44747"
+			}
+		},
+		{
+			"scope": "token.debug-token",
+			"settings": {
+				"foreground": "#B267E6"
+			}
+		},
+		
+	]
+}

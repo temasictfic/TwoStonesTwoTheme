@@ -1,0 +1,44 @@
+{
+	"name": "two-stones-two",
+	"displayName": "Two Stones Two",
+	"description": "A dark color theme based on the original TwoStones theme by gerane, with custom modifications.",
+	"version": "0.0.1",
+	"publisher": "YOUR-PUBLISHER-ID",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/temasictfic/TwoStonesTwoTheme"
+	},
+	"engines": {
+		"vscode": "^1.80.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"icon": "images/icon.png",
+	"screenshots": [
+		{
+			"path": "images/screenshot.png",
+			"caption": "Two Stones Two Theme"
+		}
+	],
+	"contributes": {
+		"themes": [
+			{
+				"label": "Two Stones Two",
+				"uiTheme": "vs-dark",
+				"path": "./themes/two-stones-two-color-theme.json"
+			}
+		]
+	},
+	"keywords": [
+		"theme",
+		"dark",
+		"color-theme",
+		"twostones"
+	],
+	"galleryBanner": {
+		"color": "#171a27",
+		"theme": "dark"
+	}
+}
